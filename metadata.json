@@ -1,0 +1,5 @@
+{
+  "name": "Veo Video Gallery",
+  "description": "Generate stunning videos using Google's Veo 3 model with text prompts and image inputs.",
+  "requestFramePermissions": []
+}
